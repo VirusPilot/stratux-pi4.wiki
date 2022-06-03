@@ -1,0 +1,35 @@
+## features:
+- passive cooling (max. CPU temperature < 60 degrees celsius when not directly exposed to sunlight)
+- very low OGN noise figure (< 5dB)
+- external GNSS mouse
+- no AHRS, only Baro module
+
+## mechanical tools required:
+- PH1 screw driver
+- small hacksaw (for Pi4 case adjustments and custom aluminium block)
+
+### Raspberry Pi board (1GB RAM is sufficient)
+- Pi3+: [https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/) 
+- Pi4: [https://www.raspberrypi.com/products/raspberry-pi-4-model-b/](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
+
+### SDRs, Antennas and Cable Adapters:
+- Nooelec: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html)
+
+### Case (designed for Pi3, some mechanical adjustments required for Pi4)
+- Eleduino: [https://www.aliexpress.com/item/32826483072.html](https://www.aliexpress.com/item/32826483072.html)
+
+### 868MHz Antenna (to replace the 978MHz Nooelec bundle antenna)
+- Taoglas: [https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/](https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/)
+
+### GNSS
+- TopGNSS: [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
+
+### Baro Module
+  - Pimoroni: [https://shop.pimoroni.com/products/bmp280-breakout-temperature-pressure-altitude-sensor?variant=15383480336467](https://shop.pimoroni.com/products/bmp280-breakout-temperature-pressure-altitude-sensor?variant=15383480336467)
+
+### Cooling
+- cooling pads (tbd)
+- custom aluminium block: 10x10x15mm
+
+### Mounting (optional)
+- Ram Mount: [https://www.rammount.com/part/RAP-224-1U](https://www.rammount.com/part/RAP-224-1U)
