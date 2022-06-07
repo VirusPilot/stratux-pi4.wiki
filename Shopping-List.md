@@ -18,8 +18,10 @@
 ### Case (designed for Pi3, some mechanical adjustments required for Pi4)
 - Eleduino: [https://www.aliexpress.com/item/32826483072.html](https://www.aliexpress.com/item/32826483072.html)
 
-### 868MHz Antenna (to replace the 978MHz Nooelec bundle antenna)
+### 868MHz Antennas (to replace the 978MHz Nooelec bundle antenna)
 - Taoglas: [https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/](https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/)
+- Prodrone: [https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179](https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179) (make sure to select the appropriate frequency and connector)
+- GliderDesignParts: [http://www.gliderdesignparts.de/ant_flarm.html](http://www.gliderdesignparts.de/ant_flarm.html)
 
 ### GNSS
 - TopGNSS: [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
