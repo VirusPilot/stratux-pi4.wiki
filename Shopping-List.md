@@ -24,7 +24,7 @@
 - GliderDesignParts: [http://www.gliderdesignparts.de/ant_flarm.html](http://www.gliderdesignparts.de/ant_flarm.html)
 - Delock: [https://www.delock.com/produkt/88688/merkmale.html?f=s](https://www.delock.com/produkt/88688/merkmale.html?f=s)
 
-*only the Taoglas antenna is hinged so make sure to order an SMA adapter according to your needs, all antennas need to be mounted vertically
+*only the Taoglas antenna is hinged so make sure to order an SMA adapter according to your needs, all antennas need to be oriented vertically
 
 ### GNSS
 - TopGNSS: [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
@@ -33,7 +33,7 @@
   - Pimoroni: [https://shop.pimoroni.com/products/bmp280-breakout-temperature-pressure-altitude-sensor?variant=15383480336467](https://shop.pimoroni.com/products/bmp280-breakout-temperature-pressure-altitude-sensor?variant=15383480336467)
 
 ### Cooling
-- cooling pads (tbd)
+- Arctic Cooling Pads: [https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A](https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A)
 - custom aluminium block: 10x10x15mm
 
 ### Mounting (optional)
