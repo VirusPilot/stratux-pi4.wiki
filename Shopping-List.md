@@ -1,11 +1,13 @@
-## features:
+## features
 - passive cooling (max. CPU temperature < 60 degrees celsius when not directly exposed to sunlight)
 - very low OGN noise figure (< 5dB)
 - external GNSS mouse
 - no AHRS, only Baro module
 - total power draw less than 7 watts (Pi4B, 2GB RAM)
 
-## tools required:
+***
+
+### tools required
 - PH1 screw driver
 - small hacksaw (for Pi4B case adjustments and custom aluminium block)
 - electric soldering iron (soldering the baro module)
