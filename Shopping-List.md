@@ -16,15 +16,23 @@
 - Nooelec: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html)
 
 ### Case (designed for Pi3, some mechanical adjustments required for Pi4)
-- Eleduino: [https://www.aliexpress.com/item/32826483072.html](https://www.aliexpress.com/item/32826483072.html)
+- Eleduino (AliExpress): [https://www.aliexpress.com/item/32826483072.html](https://www.aliexpress.com/item/32826483072.html)
+- Eleduino (directly): [http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html](http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html)
 
-### 868MHz Antennas (to replace the 978MHz Nooelec bundle antenna)*
+### 868MHz Antennas (to replace the 978MHz Nooelec bundle antenna)
 - Taoglas: [https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/](https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/)
-- Prodrone: [https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179](https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179) (make sure to select the appropriate frequency and connector)
-- GliderDesignParts: [http://www.gliderdesignparts.de/ant_flarm.html](http://www.gliderdesignparts.de/ant_flarm.html)
 - Delock: [https://www.delock.com/produkt/88688/merkmale.html?f=s](https://www.delock.com/produkt/88688/merkmale.html?f=s)
+- Prodrone: [https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179](https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179) (make sure to select the appropriate frequency and connector)
+- GliderDesignParts: [http://www.gliderdesignparts.de/ant_flarm.en.html](http://www.gliderdesignparts.de/ant_flarm.en.html)
 
-*only the Taoglas antenna is hinged so make sure to order an SMA adapter according to your needs, all antennas need to be oriented vertically
+### 1090MHz Antennas (to replace the 1090MHz Nooelec bundle antenna)
+- Prodrone: [https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179](https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179) (custom order, you specifically need to order 1090MHz)
+- GliderDesignParts: [http://www.gliderdesignparts.de/ant_adsb.en.html](http://www.gliderdesignparts.de/ant_adsb.en.html)
+
+### Antenna leg orientation remarks:
+- only the Taoglas antenna is hinged so make sure to order an SMA adapter according to your needs
+- all antennas need to be oriented vertically, in case of ProDrone and GliderDesignParts one antenna leg vertically, the other one horizontally
+- both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or angled SMA connector
 
 ### GNSS
 - TopGNSS: [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
