@@ -4,9 +4,10 @@
 - external GNSS mouse
 - no AHRS, only Baro module
 
-## mechanical tools required:
+## tools required:
 - PH1 screw driver
 - small hacksaw (for Pi4 case adjustments and custom aluminium block)
+- electric soldering iron (soldering the baro module)
 
 ### Raspberry Pi board (1GB RAM is sufficient)
 - Pi3+: [https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/) 
@@ -30,9 +31,9 @@
 - GliderDesignParts: [http://www.gliderdesignparts.de/ant_adsb.en.html](http://www.gliderdesignparts.de/ant_adsb.en.html)
 
 ### Antenna leg orientation remarks:
-- only the Taoglas antenna is hinged so make sure to order an SMA adapter according to your needs
 - all antennas need to be oriented vertically, in case of ProDrone and GliderDesignParts one antenna leg vertically, the other one horizontally
-- both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or angled SMA connector
+- only the Taoglas antenna is hinged so make sure to order an SMA adapter for all other antennas according to your needs
+- both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or an angled SMA connector
 
 ### GNSS
 - TopGNSS: [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
@@ -42,7 +43,10 @@
 
 ### Cooling
 - Arctic Cooling Pads: [https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A](https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A)
-- custom aluminium block: 10x10x15mm
+- custom aluminium block: 10x10x15mm (to make the entire case lid a large heat sink)
+- assembly:
+  - put cooling pads on both sides of the aluminium block
+  - put the aluminium block between the CPU and the case carefully when closing the case lid
 
 ### Mounting (optional)
 - Ram Mount: [https://www.rammount.com/part/RAP-224-1U](https://www.rammount.com/part/RAP-224-1U)
