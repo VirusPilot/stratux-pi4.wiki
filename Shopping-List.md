@@ -3,20 +3,21 @@
 - very low OGN noise figure (< 5dB)
 - external GNSS mouse
 - no AHRS, only Baro module
+- total power draw less than 7 watts (Pi4B, 2GB RAM)
 
 ## tools required:
 - PH1 screw driver
-- small hacksaw (for Pi4 case adjustments and custom aluminium block)
+- small hacksaw (for Pi4B case adjustments and custom aluminium block)
 - electric soldering iron (soldering the baro module)
 
 ### Raspberry Pi board (1GB RAM is sufficient)
-- Pi3+: [https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/) 
-- Pi4: [https://www.raspberrypi.com/products/raspberry-pi-4-model-b/](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
+- Pi3B+: [https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/) 
+- Pi4B: [https://www.raspberrypi.com/products/raspberry-pi-4-model-b/](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
 
-### SDRs, Antennas and Cable Adapters:
+### SDRs, Antennas and Cable Adapters Bundle:
 - Nooelec: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html)
 
-### Case (designed for Pi3, some mechanical adjustments required for Pi4)
+### Case (designed for Pi3B, some mechanical adjustments required for Pi4B)
 - Eleduino (AliExpress): [https://www.aliexpress.com/item/32826483072.html](https://www.aliexpress.com/item/32826483072.html)
 - Eleduino (directly): [http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html](http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html)
 
