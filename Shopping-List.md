@@ -32,7 +32,7 @@
 
 ### Antenna leg orientation remarks:
 - all antennas need to be oriented vertically, in case of ProDrone and GliderDesignParts one antenna leg vertically, the other one horizontally
-- only the Taoglas antenna is hinged so make sure to order an SMA adapter for all other antennas according to your needs
+- only the Taoglas and the Nooelec bundle antennas are hinged so make sure to order an SMA adapter (angled) for all other antennas according to your needs
 - both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or an angled SMA connector
 
 ### GNSS
