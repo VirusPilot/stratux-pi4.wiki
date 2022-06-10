@@ -48,8 +48,12 @@
 - Arctic Cooling Pads: [https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A](https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A)
 - custom aluminium block: 10x10x15mm (to make the entire case lid a large heat sink)
 - assembly:
-  - put cooling pads on both sides of the aluminium block
+  - put two cooling pads on top of each of the Pi's USB port metal case
+  - put one cooling pad on both sides of the aluminium block
   - put the aluminium block between the CPU and the case carefully when closing the case lid
+
+![IMG_0926](https://user-images.githubusercontent.com/43483458/173020390-2d508e01-8e5c-4de0-90e3-c11a79c09354.jpeg)
+
 
 ### Mounting (optional)
 - Ram Mount: [https://www.rammount.com/part/RAP-224-1U](https://www.rammount.com/part/RAP-224-1U)
