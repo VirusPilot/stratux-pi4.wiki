@@ -3,7 +3,9 @@
 - very low OGN noise figure (< 5dB)
 - external GNSS mouse
 - no AHRS, only Baro module
-- total power draw less than 7 watts (Pi4B, 2GB RAM)
+- total power draw measurements
+  - Pi4B, 2GB RAM: ~6.8W
+  - Pi3B, 1GB RAM: ~5.4W
 
 ***
 
