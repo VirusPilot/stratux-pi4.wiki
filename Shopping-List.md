@@ -19,7 +19,7 @@
 - Pi4B: [https://www.raspberrypi.com/products/raspberry-pi-4-model-b/](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
 
 ### SDRs, Antennas and Cable Adapters Bundle:
-- Nooelec: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html)
+- Nooelec: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html) (SDR plastic cases need to be removed so that two SDRs fit in the USB ports)
 
 ### Case (designed for Pi3B, some mechanical adjustments required for Pi4B)
 - Eleduino (AliExpress): [https://www.aliexpress.com/item/32826483072.html](https://www.aliexpress.com/item/32826483072.html)
