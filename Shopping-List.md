@@ -26,6 +26,7 @@
 ### Case (designed for Pi3B, some mechanical adjustments required for Pi4B)
 - Eleduino (AliExpress): [https://www.aliexpress.com/item/32826483072.html](https://www.aliexpress.com/item/32826483072.html)
 - Eleduino (directly): [http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html](http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html)
+![Aluminum Case for ADS-B Raspberry Pi Stratux DIY Kit Black-1](https://user-images.githubusercontent.com/43483458/173190437-577f0504-8cd9-4fc9-a853-02e41adf37d5.jpg)
 
 ### 868MHz Antennas (to replace the 978MHz Nooelec bundle antenna)
 - Taoglas: [https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/](https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/)
