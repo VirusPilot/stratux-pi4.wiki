@@ -8,6 +8,8 @@
   - Pi4B, 2GB RAM: ~6.8W
 
 ***
+![IMG_0928](https://user-images.githubusercontent.com/43483458/173189684-e39a40c8-791f-4a4a-9d39-171eb68667ff.jpeg)
+***
 
 ### tools required
 - PH1 screw driver
