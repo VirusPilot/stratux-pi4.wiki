@@ -2,19 +2,19 @@
 - passive cooling (max. CPU temperature < 60 degrees celsius when not directly exposed to sunlight)
 - very low OGN noise figure (< 5dB)
 - external GNSS mouse
-- no AHRS, only Baro module
 - total power draw measurements
-  - Pi4B, 2GB RAM: ~6.8W
   - Pi3B, 1GB RAM: ~5.4W
+  - Pi3B+, 1GB RAM: tbd.
+  - Pi4B, 2GB RAM: ~6.8W
 
 ***
 
 ### tools required
 - PH1 screw driver
 - small hacksaw (for Pi4B case adjustments and custom aluminium block)
-- electric soldering iron (soldering the baro module)
 
 ### Raspberry Pi board (1GB RAM is sufficient)
+- Pi3B: [https://www.raspberrypi.com/products/raspberry-pi-3-model-b/](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/)
 - Pi3B+: [https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/) 
 - Pi4B: [https://www.raspberrypi.com/products/raspberry-pi-4-model-b/](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
 
@@ -43,14 +43,18 @@
 ### GNSS
 - TopGNSS: [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
 
-### Baro Module
-  - Pimoroni: [https://shop.pimoroni.com/products/bmp280-breakout-temperature-pressure-altitude-sensor?variant=15383480336467](https://shop.pimoroni.com/products/bmp280-breakout-temperature-pressure-altitude-sensor?variant=15383480336467)
+### Baro only version
+  - dross:aviation: [https://dross.net/aviation/shop/assembled-plug-play-ready-bmp280-pressure-altitude-sensor-boards-for-stratux-flarm/](https://dross.net/aviation/shop/assembled-plug-play-ready-bmp280-pressure-altitude-sensor-boards-for-stratux-flarm/) (make sure to select board type v3.1)
+  - Pimoroni: [https://shop.pimoroni.com/products/bmp280-breakout-temperature-pressure-altitude-sensor?variant=15383480336467](https://shop.pimoroni.com/products/bmp280-breakout-temperature-pressure-altitude-sensor?variant=15383480336467) (electric soldering iron required)
+
+### AHRS and Baro version
+ - dross:aviation: [https://dross.net/aviation/shop/assembled-plug-play-ready-sensor-boards-for-stratux-flarm-gy91-mpu9250-mpu9255-bmp280/](https://dross.net/aviation/shop/assembled-plug-play-ready-sensor-boards-for-stratux-flarm-gy91-mpu9250-mpu9255-bmp280/) (make sure to select board type v3.1)
 
 ### Cooling
 - Arctic Cooling Pads: [https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A](https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A)
 - custom aluminium block: 10x10x15mm (to make the entire case lid a large heat sink)
 - assembly:
-  - put two cooling pads on top of each of the Pi's USB port metal case
+  - put two cooling pads on top of each of the Pi's USB port metal cases
   - put one cooling pad on both sides of the aluminium block
   - put the aluminium block between the CPU and the case carefully when closing the case lid
 
