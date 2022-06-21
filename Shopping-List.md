@@ -24,11 +24,16 @@
 - Nooelec nano 2+: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html) (SDR plastic cases need to be removed so that two SDRs fit in the USB ports)
 - Nooelec nano 3: [https://www.nooelec.com/store/stratux-bundle-nano-3.html](https://www.nooelec.com/store/stratux-bundle-nano-3.html)
 
-### Case (designed for Pi3B, some mechanical adjustments required for Pi4B)
+### Eleduino Case (designed for Pi3B, some mechanical adjustments required for Pi4B)
 - Eleduino (AliExpress): [https://www.aliexpress.com/item/32826483072.html](https://www.aliexpress.com/item/32826483072.html)
 - Eleduino (directly): [http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html](http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html)
 
 ![Aluminum Case for ADS-B Raspberry Pi Stratux DIY Kit Black-1](https://user-images.githubusercontent.com/43483458/173190437-577f0504-8cd9-4fc9-a853-02e41adf37d5.jpg)
+
+### Hammond Case (standard aluminium case, needs more mechanical adjustments)
+- Hammond: [https://www.hammfg.com/part/1455J1601BK](https://www.hammfg.com/part/1455J1601BK)
+
+![1455j1601bkrb](https://user-images.githubusercontent.com/43483458/174755613-37c8ea60-8dc0-4fdb-ab64-f890133fe283.jpg)
 
 ### 868MHz Antennas (to replace the 978MHz Nooelec bundle antenna)
 - Taoglas: [https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/](https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/)
