@@ -51,7 +51,8 @@
 - both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or an angled SMA connector
 
 ### GNSS
-- TopGNSS: [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
+- TopGNSS (AliExpress): [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
+-  TopGNSS (directly): [https://www.topgnss.com/product1/showproduct.php?id=38](https://www.topgnss.com/product1/showproduct.php?id=38)
 
 ### Baro only version
   - dross:aviation: [https://dross.net/aviation/shop/assembled-plug-play-ready-bmp280-pressure-altitude-sensor-boards-for-stratux-flarm/](https://dross.net/aviation/shop/assembled-plug-play-ready-bmp280-pressure-altitude-sensor-boards-for-stratux-flarm/) (make sure to select board type v3.1)
