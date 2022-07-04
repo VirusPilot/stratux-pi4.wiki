@@ -63,7 +63,9 @@
 
 ### Cooling
 - Arctic Cooling Pads: [https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A](https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A)
-- custom aluminium block: 10x10x15mm (to make the entire case lid a large heat sink)
+- custom aluminium block (to make the entire case lid a large heat sink)
+  - for Pi3B+ and Pi4: 10x10x15mm
+  - for Pi3B: 15x15x15mm
 - assembly:
   - put two cooling pads on top of each of the Pi's USB port metal cases
   - put one cooling pad on both sides of the aluminium block
