@@ -13,7 +13,7 @@
 
 ### tools required
 - PH1 screw driver
-- small hacksaw (for Pi4B case adjustments and custom aluminium block)
+- small hacksaw (for mechanical case adjustments and custom aluminium block)
 
 ### Raspberry Pi board (1GB RAM is sufficient)
 - Pi3B: [https://www.raspberrypi.com/products/raspberry-pi-3-model-b/](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/)
@@ -24,7 +24,7 @@
 - Nooelec nano 2+: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html) (SDR plastic cases need to be removed so that two SDRs fit in the USB ports)
 - Nooelec nano 3: [https://www.nooelec.com/store/stratux-bundle-nano-3.html](https://www.nooelec.com/store/stratux-bundle-nano-3.html)
 
-### Eleduino Case (designed for Pi3B, some mechanical adjustments required for Pi4B)
+### Eleduino Stratux Case (designed for Pi3B, some mechanical adjustments required for Pi4B)
 - Eleduino (AliExpress): [https://www.aliexpress.com/item/32826483072.html](https://www.aliexpress.com/item/32826483072.html)
 - Eleduino (directly): [http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html](http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html)
 
@@ -50,7 +50,7 @@
 - only the Taoglas and the Nooelec bundle antennas are hinged so make sure to order an SMA adapter (angled) for all other antennas according to your needs
 - both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or an angled SMA connector
 
-### GNSS
+### GNSS (some mechanical adjustments required so that the USB plug fits)
 - TopGNSS (AliExpress): [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
 -  TopGNSS (directly): [https://www.topgnss.com/product1/showproduct.php?id=38](https://www.topgnss.com/product1/showproduct.php?id=38)
 
