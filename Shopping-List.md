@@ -3,9 +3,9 @@
 - very low OGN noise figure (< 5dB)
 - external GNSS mouse
 - total power draw measurements
-  - Pi3B, 1GB RAM: ~5.4W
-  - Pi3B+, 1GB RAM: tbd.
-  - Pi4B, 2GB RAM: ~6.8W
+  - **Pi3B**, 1GB RAM: ~5.4W
+  - **Pi3B+**, 1GB RAM: tbd.
+  - **Pi4B**, 2GB RAM: ~6.8W
 
 ***
 ![IMG_0928](https://user-images.githubusercontent.com/43483458/173189684-e39a40c8-791f-4a4a-9d39-171eb68667ff.jpeg)
@@ -30,7 +30,7 @@
 
 ![Aluminum Case for ADS-B Raspberry Pi Stratux DIY Kit Black-1](https://user-images.githubusercontent.com/43483458/173190437-577f0504-8cd9-4fc9-a853-02e41adf37d5.jpg)
 
-### Hammond Case (standard aluminium case, needs more mechanical adjustments)
+### Hammond Case (standard aluminium case, needs more mechanical adjustments, Pi board needs to be mounted upside down)
 - Hammond: [https://www.hammfg.com/part/1455J1601BK](https://www.hammfg.com/part/1455J1601BK)
 
 ![1455j1601bkrb](https://user-images.githubusercontent.com/43483458/174755613-37c8ea60-8dc0-4fdb-ab64-f890133fe283.jpg)
@@ -50,9 +50,9 @@
 - only the Taoglas and the Nooelec bundle antennas are hinged so make sure to order an SMA adapter (angled) for all other antennas according to your needs
 - both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or an angled SMA connector
 
-### GNSS (some mechanical adjustments required so that the USB plug fits)
+### GNSS (some mechanical adjustments required to the Eleduino case side cover so that the USB plug fits)
 - TopGNSS (AliExpress): [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
--  TopGNSS (directly): [https://www.topgnss.com/product1/showproduct.php?id=38](https://www.topgnss.com/product1/showproduct.php?id=38)
+- TopGNSS (directly): [https://www.topgnss.com/product1/showproduct.php?id=38](https://www.topgnss.com/product1/showproduct.php?id=38)
 
 ### Baro only version
   - dross:aviation: [https://dross.net/aviation/shop/assembled-plug-play-ready-bmp280-pressure-altitude-sensor-boards-for-stratux-flarm/](https://dross.net/aviation/shop/assembled-plug-play-ready-bmp280-pressure-altitude-sensor-boards-for-stratux-flarm/) (make sure to select board type v3.1)
@@ -64,8 +64,8 @@
 ### Cooling
 - Arctic Cooling Pads: [https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A](https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A)
 - custom aluminium block (to make the entire case lid a large heat sink)
-  - for Pi3B+ and Pi4: 10x10x15mm
-  - for Pi3B: 15x15x15mm
+  - for **Pi3B+** and **Pi4**: 10x10x15mm
+  - for **Pi3B**: 15x15x15mm
 - assembly:
   - put two cooling pads on top of each of the Pi's USB port metal cases
   - put one cooling pad on both sides of the aluminium block
