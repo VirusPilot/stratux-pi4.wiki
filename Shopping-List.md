@@ -76,3 +76,4 @@
 
 ### Mounting (optional)
 - Ram Mount: [https://www.rammount.com/part/RAP-224-1U](https://www.rammount.com/part/RAP-224-1U)
+- Suction Cup with adhesive plate: [https://www.amazon.de/gp/product/B0852ZT61X/](https://www.amazon.de/gp/product/B0852ZT61X/)
