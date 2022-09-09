@@ -14,6 +14,7 @@
 ### tools required
 - PH1 screw driver
 - small hacksaw (for mechanical case adjustments and custom aluminium block)
+- 5mm drill bit for optional mounting
 
 ### Raspberry Pi board (1GB RAM is sufficient)
 - Pi3B: [https://www.raspberrypi.com/products/raspberry-pi-3-model-b/](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/)
@@ -74,6 +75,5 @@
 ![IMG_0926](https://user-images.githubusercontent.com/43483458/173020390-2d508e01-8e5c-4de0-90e3-c11a79c09354.jpeg)
 
 
-### Mounting (optional)
+### Mounting (optional, you need to drill two 5mm holes in the case bottom)
 - Ram Mount: [https://www.rammount.com/part/RAP-224-1U](https://www.rammount.com/part/RAP-224-1U)
-- Suction Cup with adhesive plate: [https://www.amazon.de/gp/product/B0852ZT61X/](https://www.amazon.de/gp/product/B0852ZT61X/)
