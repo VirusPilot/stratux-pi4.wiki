@@ -36,13 +36,13 @@
 
 ![1455j1601bkrb](https://user-images.githubusercontent.com/43483458/174755613-37c8ea60-8dc0-4fdb-ab64-f890133fe283.jpg)
 
-### 868MHz Antennas (to replace the 978MHz Nooelec bundle antenna)
+### 868MHz Antennas (necessary to replace the 978MHz Nooelec bundle antenna)
 - Taoglas: [https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/](https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/)
 - Delock: [https://www.delock.com/produkt/88688/merkmale.html?f=s](https://www.delock.com/produkt/88688/merkmale.html?f=s)
 - Prodrone: [https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179](https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179) (make sure to select the appropriate frequency and connector)
 - GliderDesignParts: [http://www.gliderdesignparts.de/ant_flarm.en.html](http://www.gliderdesignparts.de/ant_flarm.en.html)
 
-### 1090MHz Antennas (to replace the 1090MHz Nooelec bundle antenna)
+### 1090MHz Antennas (as an alternative to the 1090MHz Nooelec bundle antenna)
 - Prodrone: [https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179](https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179) (custom order, you specifically need to order 1090MHz)
 - GliderDesignParts: [http://www.gliderdesignparts.de/ant_adsb.en.html](http://www.gliderdesignparts.de/ant_adsb.en.html)
 
