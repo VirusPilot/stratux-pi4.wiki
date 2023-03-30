@@ -27,7 +27,7 @@
 
 ### Eleduino Stratux Case (designed for Pi3B, some mechanical adjustments required for Pi4B)
 - Eleduino Store: [http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html](http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html)
-- latest versions of this case seem to include a fan - not tested yet but certainly a good alternative to passive cooling with custom aluminium blocks
+- latest version of this case includes a fan - certainly a good alternative but instead of the fan, passive cooling with custom aluminium blocks as described below is still possible
 
 ![Aluminum Case for ADS-B Raspberry Pi Stratux DIY Kit Black-1](https://user-images.githubusercontent.com/43483458/173190437-577f0504-8cd9-4fc9-a853-02e41adf37d5.jpg)
 
