@@ -8,8 +8,11 @@
   - **Pi4B**, 2GB RAM: ~6.8W
 
 ***
-![IMG_0928](https://user-images.githubusercontent.com/43483458/173189684-e39a40c8-791f-4a4a-9d39-171eb68667ff.jpeg)
+![IMG_1332](https://user-images.githubusercontent.com/43483458/228872948-4f01ed47-afcb-487d-8dcf-ba94e7d4f102.jpeg)
 ***
+![IMG_1331](https://user-images.githubusercontent.com/43483458/228873115-e91fecf6-df98-4c53-9430-d138690be881.jpeg)
+***
+
 
 ### tools required
 - PH1 screw driver
@@ -25,9 +28,8 @@
 - Nooelec nano 2+: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html) (SDR plastic cases need to be removed so that two SDRs fit in the USB ports)
 - Nooelec nano 3: [https://www.nooelec.com/store/stratux-bundle-nano-3.html](https://www.nooelec.com/store/stratux-bundle-nano-3.html)
 
-### Eleduino Stratux Case (designed for Pi3B, some mechanical adjustments required for Pi4B)
+### Eleduino Stratux Case with Fan (designed for Pi3B, some mechanical adjustments required for Pi4B)
 - Eleduino Store: [http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html](http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html)
-- latest version of this case includes a fan - certainly a good alternative to passive cooling with custom aluminium blocks
 
 ![Aluminum Case for ADS-B Raspberry Pi Stratux DIY Kit Black-1](https://user-images.githubusercontent.com/43483458/173190437-577f0504-8cd9-4fc9-a853-02e41adf37d5.jpg)
 
@@ -59,9 +61,6 @@
 ### optional cooling
 - Arctic Cooling Pads: [https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A](https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A)
 - put two cooling pads on top of each of the Pi's USB port metal cases
-
-![IMG_0926](https://user-images.githubusercontent.com/43483458/173020390-2d508e01-8e5c-4de0-90e3-c11a79c09354.jpeg)
-
 
 ### Mounting (optional, you need to drill two 5mm holes in the case bottom)
 - Ram Mount: [https://www.rammount.com/part/RAP-224-1U](https://www.rammount.com/part/RAP-224-1U)
