@@ -31,11 +31,6 @@
 
 ![Aluminum Case for ADS-B Raspberry Pi Stratux DIY Kit Black-1](https://user-images.githubusercontent.com/43483458/173190437-577f0504-8cd9-4fc9-a853-02e41adf37d5.jpg)
 
-### Hammond Case (standard aluminium case, needs more mechanical adjustments, Pi board needs to be mounted upside down)
-- Hammond: [https://www.hammfg.com/part/1455J1601BK](https://www.hammfg.com/part/1455J1601BK)
-
-![1455j1601bkrb](https://user-images.githubusercontent.com/43483458/174755613-37c8ea60-8dc0-4fdb-ab64-f890133fe283.jpg)
-
 ### 868MHz Antennas (necessary to replace the 978MHz Nooelec bundle antenna)
 - Taoglas: [https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/](https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/)
 - Delock: [https://www.delock.com/produkt/88688/merkmale.html?f=s](https://www.delock.com/produkt/88688/merkmale.html?f=s)
