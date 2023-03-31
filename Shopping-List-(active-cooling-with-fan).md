@@ -63,6 +63,7 @@
 ### optional cooling
 - Arctic Cooling Pads: [https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A](https://www.arctic.de/en/TP-2-APT2560/ACTPD00003A)
 - put two cooling pads on top of each of the Pi's USB port metal cases
+- a flat copper heatsink (15x15x1.5mm) is recommended for the Pi CPU, "classic" Pi heatsinks are too high
 
 ### Mounting (optional, you need to drill two 5mm holes in the case bottom)
 - Ram Mount: [https://www.rammount.com/part/RAP-224-1U](https://www.rammount.com/part/RAP-224-1U)
