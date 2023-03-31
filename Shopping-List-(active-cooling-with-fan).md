@@ -50,7 +50,7 @@
 - only the Taoglas and the Nooelec bundle antennas are hinged so make sure to order an SMA adapter (angled) for all other antennas according to your needs
 - both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or an angled SMA connector
 
-### GNSS (some mechanical adjustments required to the Eleduino case side cover so that the USB plug fits)
+### GNSS (some mechanical adjustments required to the Eleduino case side cover so that the USB plug fits, a M5 rubber grommet is recommended)
 - TopGNSS (AliExpress): [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
 - TopGNSS (directly): [https://www.topgnss.com/product1/showproduct.php?id=38](https://www.topgnss.com/product1/showproduct.php?id=38)
 
