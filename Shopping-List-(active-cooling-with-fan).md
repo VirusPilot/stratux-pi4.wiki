@@ -8,9 +8,9 @@
   - **Pi4B**, 2GB RAM: ~6.8W
 
 ***
-![IMG_1333](https://user-images.githubusercontent.com/43483458/228883107-2daf929b-7bbe-4206-869a-bdbda82bc7fd.jpeg)
+![IMG_1334](https://user-images.githubusercontent.com/43483458/229285899-9f1611e9-6780-4408-a41f-818c5578154d.jpeg)
 ***
-![IMG_1332](https://user-images.githubusercontent.com/43483458/228872948-4f01ed47-afcb-487d-8dcf-ba94e7d4f102.jpeg)
+![IMG_1335](https://user-images.githubusercontent.com/43483458/229285938-4b8251fc-a944-437d-a708-7d354da5a0bf.jpeg)
 ***
 ![IMG_1331](https://user-images.githubusercontent.com/43483458/228873115-e91fecf6-df98-4c53-9430-d138690be881.jpeg)
 ***
