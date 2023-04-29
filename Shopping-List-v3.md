@@ -1,5 +1,5 @@
 ## features
-- active cooling with large 2mm copper heatsink (max. CPU temperature < 60 degrees celsius when not directly exposed to sunlight)
+- passive cooling with large 2mm copper heatsink (max. CPU temperature < 60 degrees celsius when not directly exposed to sunlight)
 - very low OGN noise figure (< 5dB)
 - external GNSS mouse
 - total power draw measurements
@@ -28,7 +28,7 @@
 - Nooelec nano 2+: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html) (SDR plastic cases need to be removed so that two SDRs fit in the USB ports)
 - Nooelec nano 3: [https://www.nooelec.com/store/stratux-bundle-nano-3.html](https://www.nooelec.com/store/stratux-bundle-nano-3.html)
 
-### Eleduino Stratux Case with Fan (designed for Pi3B, some mechanical adjustments required for Pi4B)
+### Eleduino Stratux Case with (optional) Fan (designed for Pi3B, some mechanical adjustments required for Pi4B)
 - Eleduino Store: [http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html](http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html)
 
 ![Aluminum Case for ADS-B Raspberry Pi Stratux DIY Kit Black-1](https://user-images.githubusercontent.com/43483458/173190437-577f0504-8cd9-4fc9-a853-02e41adf37d5.jpg)
