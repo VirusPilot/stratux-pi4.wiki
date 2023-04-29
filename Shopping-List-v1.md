@@ -1,5 +1,5 @@
 ## features
-- passive cooling (max. CPU temperature < 60 degrees celsius when not directly exposed to sunlight)
+- passive cooling with custom aluminium block (max. CPU temperature < 60 degrees celsius when not directly exposed to sunlight)
 - very low OGN noise figure (< 5dB)
 - external GNSS mouse
 - total power draw measurements
