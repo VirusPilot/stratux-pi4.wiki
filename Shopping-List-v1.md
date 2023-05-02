@@ -4,7 +4,7 @@
 - external GNSS mouse
 - total power draw measurements
   - **Pi3B**, 1GB RAM: ~5.4W
-  - **Pi3B+**, 1GB RAM: tbd.
+  - **Pi3B+**, 1GB RAM: ~6.6W
   - **Pi4B**, 2GB RAM: ~6.8W
 
 ***
