@@ -1,5 +1,7 @@
 ## features
-- passive cooling with large 2mm copper heatsink (max. CPU temperature < 60 degrees celsius when not directly exposed to sunlight)
+- active cooling with fan, connected to Raspberry Pi pins 17 & 20 (+3.3V and Ground)
+- large 2mm copper heatsink
+- max. CPU temperature < 60 degrees celsius when not directly exposed to sunlight (otherwise < 70 degrees celsius)
 - very low OGN noise figure (< 5dB)
 - 868MHz transmitter module included (supporting multiple protocols)
 - total power draw measurements
@@ -8,7 +10,7 @@
   - **Pi4B**, 2GB RAM: ~6.8W
 
 ***
-![IMG_1536](https://github.com/VirusPilot/stratux-pi4/assets/43483458/5835bc79-1db6-47cb-b4b3-8062d263a087)
+![IMG_1549](https://github.com/VirusPilot/stratux-pi4/assets/43483458/4452f002-31b3-446a-b6c6-c8df945733a9)
 ***
 ![IMG_1531](https://github.com/VirusPilot/stratux-pi4/assets/43483458/c0a449f9-8f54-440a-818d-f0ba49903141)
 ***
@@ -29,7 +31,7 @@
 - Nooelec nano 2+: [https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html](https://www.nooelec.com/store/stratux-bundle-nano-2-plus.html) (SDR plastic cases need to be removed so that two SDRs fit in the USB ports)
 - Nooelec nano 3: [https://www.nooelec.com/store/stratux-bundle-nano-3.html](https://www.nooelec.com/store/stratux-bundle-nano-3.html)
 
-### Eleduino Stratux Case with (optional) Fan (designed for Pi3B, some mechanical adjustments required for Pi4B)
+### Eleduino Stratux Case with Fan (designed for Pi3B, some mechanical adjustments required for Pi4B)
 - Eleduino Store: [http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html](http://www.eleduino.com/Aluminum-Case-for-ADS-B-Raspberry-Pi-Stratux-DIY-Kit-Black-p10625.html)
 
 ![Aluminum Case for ADS-B Raspberry Pi Stratux DIY Kit Black-1](https://user-images.githubusercontent.com/43483458/173190437-577f0504-8cd9-4fc9-a853-02e41adf37d5.jpg)
@@ -55,7 +57,7 @@
   - the included GPS antenna needs to be attached outside of the case
   - as an alternative you can use any other GPS antenna type (a U.FL/SMA female pigtail cable is required and a 7mm hole needs to be drilled)
   - a short USB-A to USB-C cable is required to connect the module to the Pi's USB ports
-  - the transmitter module can simply be glued on top of the Pi copper heatsink
+  - the transmitter module can simply be glued on top of the Raspberry Pi copper heatsink
 
 ### Baro
   - Pimoroni: https://shop.pimoroni.com/products/bmp280-breakout-temperature-pressure-altitude-sensor?variant=15383480336467 (electric soldering iron required)
