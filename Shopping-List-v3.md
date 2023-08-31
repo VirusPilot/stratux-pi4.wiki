@@ -35,7 +35,7 @@
 
 ### 868MHz Antennas (necessary to replace the 978MHz Nooelec bundle antenna)
 - Taoglas: [https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/](https://www.taoglas.com/product/ti-85-2113-2dbi-868mhz-terminal-mount-dipole-antenna/)
-- Delock: [https://www.delock.com/produkt/88688/merkmale.html?f=s](https://www.delock.com/produkt/88688/merkmale.html?f=s)
+- Delock: [https://www.delock.com/produkt/88689/merkmale.html?f=s](https://www.delock.com/produkt/88689/merkmale.html?f=s)
 - Prodrone: [https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179](https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179) (make sure to select the appropriate frequency and connector)
 - GliderDesignParts: [http://www.gliderdesignparts.de/ant_flarm.en.html](http://www.gliderdesignparts.de/ant_flarm.en.html)
 
