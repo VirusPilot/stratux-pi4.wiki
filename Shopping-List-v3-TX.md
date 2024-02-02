@@ -46,6 +46,11 @@
 - Prodrone: [https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179](https://shop.prodrone.pl/en_US/p/ProFlex-Vee-868Mhz-915MHz/179) (custom order, you specifically need to order 1090MHz)
 - GliderDesignParts: [http://www.gliderdesignparts.de/ant_adsb.en.html](http://www.gliderdesignparts.de/ant_adsb.en.html)
 
+### GPS Antenna
+- https://gnss.store/gnss-rtk-multiband-antennas/141-elt0124.html (rather expensive)
+- https://gnss.store/gnss-rtk-multiband-antennas/210-elt0176.html (needs to be mounted somewhere on top of the case)
+- https://gnss.store/gnss-rtk-multiband-antennas/218-elt0181.html (needs to be mounted somewhere on top of the case)
+
 ### Antenna leg orientation remarks:
 - all antennas need to be oriented vertically, in case of ProDrone and GliderDesignParts one antenna leg vertically, the other one horizontally
 - only the Taoglas and the Nooelec bundle antennas are hinged so make sure to order an SMA adapter (angled) for all other antennas according to your needs
