@@ -49,10 +49,8 @@
 - both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or an angled SMA connector
 
 ### GNSS (some mechanical adjustments required to the Eleduino case side cover so that the USB plug fits, a M5 rubber grommet is recommended)
-- TopGNSS GN-803G (AliExpress): [https://www.aliexpress.com/item/32951942245.html](https://www.aliexpress.com/item/32951942245.html)
-- TopGNSS GNSS100L (AliExpress): [https://www.aliexpress.com/item/32947733363.html](https://www.aliexpress.com/item/32947733363.html)
-- TopGNSS GN-803G (directly): [https://www.topgnss.com/product1/showproduct.php?id=38](https://www.topgnss.com/product1/showproduct.php?id=38)
-- TopGNSS GNSS100L (directly): [https://www.topgnss.com/product1/showproduct.php?id=37](https://www.topgnss.com/product1/showproduct.php?id=37)
+- [TopGNSS GN-803G](https://www.topgnss.store/en-de/collections/usb-gnss-receiver-1/products/topgnss-usb-gps-glonass-receiver-module-antenna-gn-803g-usb-gnss-gps-glonass-receiver-gmouse-industrial-application)
+- [TopGNSS GNSS100L](https://www.topgnss.store/en-de/collections/usb-gnss-receiver-1/products/industrial-application-usb-gps-glonass-galileo-receiver-module-antenna-gnss100l-usb-gnss-gps-glonass-galileo-receiver-2)
 
 ### Baro only version
   - dross:aviation: [https://dross.net/aviation/shop/assembled-plug-play-ready-bmp280-pressure-altitude-sensor-boards-for-stratux-flarm/](https://dross.net/aviation/shop/assembled-plug-play-ready-bmp280-pressure-altitude-sensor-boards-for-stratux-flarm/) (make sure to select board type v3.1)
