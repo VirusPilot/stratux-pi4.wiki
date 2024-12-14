@@ -57,7 +57,8 @@
 - both ProDrone and GliderDesignParts antennas can be custom ordered with either a straight or an angled SMA connector
 
 ### 868MHz transmitter module
-  - **Lilygo** T-Beam S3 Core u-blox M10S board: [https://www.aliexpress.com/item/1005005418286231.html](https://www.aliexpress.com/item/1005005418286231.html) (please select CORE UBLOX 868MHz)
+  - **Lilygo** T-Beam S3 Supreme (with u-blox M10S): [https://www.aliexpress.com/item/1005005418286231.html](https://www.aliexpress.com/item/1005005418286231.html) (please select UBLOX and 868MHz)
+  - the S3 Core board is mounted on the S3 Supreme module and needs to be detached
   - a 7mm hole needs to be drilled for the 868MHz transmitter antenna pigtail connector
   - the included GPS antenna needs to be attached outside of the case
   - as an alternative you can use any other GPS antenna type (a U.FL/SMA female pigtail cable is required and a 7mm hole needs to be drilled)
